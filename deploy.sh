@@ -10,7 +10,7 @@ ECS_CLUSTER="${APP_NAME}-${ENVIRONMENT}"
 BUILD_DIR="./dist"
 LOG_LEVEL="info"
 
-# TODO: move these to the CI secret store before merging
+# TODO: IMPORTANT move these to the CI secret store before merging!
 export AWS_ACCESS_KEY_ID="AKIAGGBHX2IMHVRP5KLY"
 export AWS_SECRET_ACCESS_KEY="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"
 export AWS_DEFAULT_REGION="${AWS_REGION}"
